@@ -18,199 +18,246 @@
 
 <body>
 
-    <header class="header">
-        <h1>JAYPEE'S PORTFOLIO</h1>
-    </header>
+    <!-- HEADER -->
+<header class="header">
+    <h1>JAYPEE'S PORTFOLIO</h1>
+</header>
 
-    <main>
+<main>
 
-        <!-- HOME SECTION -->
-        <section id="home" class="hero">
+    <!-- HOME SECTION -->
+    <section id="home" class="hero">
 
-            <div class="profile-container">
-                <img src="profile.jpg" alt="Jaypee's Profile Picture">
+        <div class="profile-container">
+            <img src="images/profile.jpg" alt="Jaypee's Profile Picture">
+        </div>
+
+        <div class="hero-content">
+
+            <h2>Welcome to my Student Journal</h2>
+
+            <p>
+                Peek into my learning experiences,
+                activities, and personal thoughts.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#about" class="button">About Jaypee</a>
+                <a href="#contact" class="button">Contact Jaypee</a>
             </div>
 
-            <div class="hero-content">
-                <h2>Welcome to my Student Journal</h2>
+        </div>
 
-                <p>
-                    Peek of my learning experiences,
-                    activities, and personal thoughts.
-                </p>
+    </section>
 
-                <div class="hero-buttons">
-                    <a href="#about" class="button">About Jaypee</a>
-                    <a href="#contact" class="button">Contact Jaypee</a>
-                </div>
+
+    <!-- MAIN CARD LAYOUT -->
+    <div class="card-layout">
+
+        <!-- ABOUT JAYPEE -->
+        <section id="about" class="content-section about-card">
+
+            <h2>About Jaypee</h2>
+
+            <p class="section-intro">
+                Get to know a little more about me.
+            </p>
+
+            <div class="personal-info">
+
+                <p><strong>Full Name:</strong> Jaypee Bliss Ammugauan Panganiban</p>
+
+                <p><strong>Age:</strong> 14 years old</p>
+
+                <p><strong>Grade & Section:</strong> Grade 9 Lonsdaleite</p>
+
+                <p><strong>School:</strong> Regional Science High School for Region 2</p>
+
+                <p><strong>Interests:</strong> Your interests</p>
+
+            </div>
+
+            <p class="about-description">
+                Hi sir! Welcome to my Creative Tech E-portfolio.
+            </p>
+
+        </section>
+
+
+        <!-- CONTACT -->
+        <section id="contact" class="content-section contact-card">
+
+            <h2>Where to Find Jaypee</h2>
+
+            <p class="section-intro">
+                You can find me through these platforms!
+            </p>
+
+            <div class="contact-info">
+
+                <p><strong>Instagram:</strong> @Redhorsepapi</p>
+
+                <p><strong>TikTok:</strong> @Jaypeebliss</p>
+
+                <p><strong>Facebook:</strong> Jaypee Bliss</p>
+
             </div>
 
         </section>
 
 
-        <!-- CARD LAYOUT -->
-        <div class="card-layout">
+        <!-- RIGHT COLUMN -->
+        <div class="right-column">
 
-            <!-- ABOUT JAYPEE -->
-            <section id="about" class="content-section about-card">
+            <!-- LEARNING ACTIVITIES -->
+            <section id="activities" class="content-section activities-card">
 
-                <h2>About Jaypee</h2>
+                <div class="card-heading">
 
-                <p class="section-intro">
-                    Get to know a little more about me
-                </p>
+                    <h2>Learning Activities</h2>
 
-                <div class="personal-info">
-
-                    <p><strong>Full Name:</strong> Jaypee Bliss Ammugauan Panganiban</p>
-
-                    <p><strong>Date of Birth:</strong> February 7, 2012</p>
-
-                    <p><strong>Age:</strong>14 years old </p>
-
-                    <p><strong>Grade & Section:</strong> Grade 9 Lonsdaleite</p>
-
-                    <p><strong>School:</strong> Regional Science High School for Region 2</p>
-
-                    <p><strong>Interests:</strong> Your interests</p>
+                    <button class="expand-button" id="toggleActivities">
+                        ~
+                    </button>
 
                 </div>
 
-                <p class="about-description">
-                    Hi sir! Welcome to my Creative Tech E-portfolio
-                </p>
+                <div id="activitiesContent" class="expandable-content" hidden>
+
+                    <p class="section-intro">
+                        Here are my learning activities and their corresponding scores.
+                    </p>
+
+                    <div class="activity-list">
+
+                        <!-- ACTIVITY 1 -->
+                        <article class="activity-item">
+
+                            <img src="SumTerm2.jpg"
+                                 alt="SumTerm2 Activity">
+
+                            <h3>Summative Test Term 2</h3>
+
+                            <p><strong>Score in this activity: </strong>38</p>
+
+                        </article>
+
+
+                        <!-- ACTIVITY 2 -->
+                        <article class="activity-item">
+
+                            <img src="ActBackpack.jpg"
+                                 alt="ActBackpack Activity">
+
+                            <h3>Act Backpack</h3>
+
+                            <p><strong>Score in this activity: </strong>9</p>
+
+                        </article>
+
+
+                        <!-- ACTIVITY 3 -->
+                        <article class="activity-item">
+
+                            <img src="ActBoid.jpg"
+                                 alt="ActBoid Activity">
+
+                            <h3>Act Void</h3>
+
+                            <p><strong>Score in this activity: </strong>23</p>
+
+                        </article>
+
+
+                        <!-- ACTIVITY 4 -->
+                        <article class="activity-item">
+
+                            <img src="ActDataStructure.jpg"
+                                 alt="ActDataStructure Activity">
+
+                            <h3>Act Data Structure</h3>
+
+                            <p><strong>Score in this activity: </strong>16</p>
+
+                        </article>
+
+
+                        <!-- ACTIVITY 5 -->
+                        <article class="activity-item">
+
+                            <img src="Snippet.jpg"
+                                 alt="Snippet Activity">
+
+                            <h3>Snippet Activity</h3>
+
+                            <p><strong>Score in this activity: </strong>14</p>
+
+                        </article>
+
+                    </div>
+
+                </div>
 
             </section>
 
 
-            <!-- CONTACT -->
-            <section id="contact" class="content-section contact-card">
+            <!-- ACTIVITY RANTS -->
+            <section id="diaries" class="content-section diaries-card">
 
-                <h2>Where to Find Jaypee</h2>
+                <div class="card-heading">
 
-                <p class="section-intro">
-                    You can find me through these platforms!
-                </p>
+                    <h2>Activity Rants</h2>
 
-                <div class="contact-info">
+                    <button class="expand-button" id="toggleRants">
+                        ~
+                    </button>
 
-                    <p><strong>Instagram:</strong> @Redhorsepapi</p>
+                </div>
 
-                    <p><strong>TikTok:</strong> @Jaypeebliss</p>
+                <div id="rantsContent" class="expandable-content" hidden>
 
-                    <p><strong>Facebook:</strong> Jaypee Bliss</p>
+                    <p class="section-intro">
+                        Space for my thoughts and reflections.
+                    </p>
 
-                    <p><strong>Contact Number:</strong> 09760214916</p>
+                    <div class="notes-list">
 
-                    <p><strong>Classroom Location:</strong> Grade 9 Building - LONSDALEITE</p>
+                        <article class="note-item">
+
+                            <h3>Reflections</h3>
+
+                            <p>
+                               - SANAA NAG NONOTESS AKO NG MABUTI 
+                               HUUHU
+
+                               - Di ako nag pipicture ng ppt pag may 
+                                pinapapicture ka sir kaya 
+                                nahihirapan ako sa activities 
+                            </p>
+
+                        </article>
+
+                    </div>
 
                 </div>
 
             </section>
-
-
-            <!-- RIGHT SIDE -->
-            <div class="right-column">
-
-                <!-- LEARNING ACTIVITIES -->
-                <section id="activities" class="content-section activities-card">
-
-                    <div class="card-heading">
-                        <h2>Learning Activities</h2>
-
-                        <button class="expand-button" id="toggleActivities">
-                            +
-                        </button>
-                    </div>
-
-                    <div id="activitiesContent" class="expandable-content" hidden>
-
-                        <p class="section-intro">
-                            Activities Record
-                        </p>
-
-                        <button class="add-button" id="addActivity">
-                            + Add Activity
-                        </button>
-
-                        <div id="activityForm" class="entry-form" hidden>
-
-                            <input type="text" id="activityTitle"
-                                placeholder="Activity title">
-
-                            <textarea id="activityDescription"
-                                placeholder="Write a short description..."></textarea>
-
-                            <input type="file" id="activityImage" accept="image/*">
-
-                            <div class="form-buttons">
-                                <button id="saveActivity">Save Activity</button>
-                                <button id="cancelActivity">Cancel</button>
-                            </div>
-
-                        </div>
-
-                        <div id="activityList" class="activity-list"></div>
-
-                    </div>
-
-                </section>
-
-
-                <!-- ACTIVITY RANTS -->
-                <section id="diaries" class="content-section diaries-card">
-
-                    <div class="card-heading">
-                        <h2>Activity Rants</h2>
-
-                        <button class="expand-button" id="toggleRants">
-                            +
-                        </button>
-                    </div>
-
-                    <div id="rantsContent" class="expandable-content" hidden>
-
-                        <p class="section-intro">
-                            A space for my thoughts.
-                        </p>
-
-                        <button class="add-button" id="addNote">
-                            + Add Note
-                        </button>
-
-                        <div id="noteForm" class="entry-form" hidden>
-
-                            <input type="text" id="noteTitle"
-                                placeholder="Note title">
-
-                            <textarea id="noteText"
-                                placeholder="Write what do u think about the acivities..."></textarea>
-
-                            <div class="form-buttons">
-                                <button id="saveNote">Save Note</button>
-                                <button id="cancelNote">Cancel</button>
-                            </div>
-
-                        </div>
-
-                        <div id="notesList" class="notes
--list"></div>
-
-                    </div>
-
-                </section>
-
-            </div>
 
         </div>
 
-    </main>
+    </div>
 
-    <footer>
-        <p>© 2026 JP's Portfolio - Creative Technology</p>
-    </footer>
+</main>
 
-    <script src="script.js"></script>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 JP's Portfolio - Creative Technology</p>
+</footer>
+
+
+<!-- JAVASCRIPT -->
+<script src="script.js"></script>
 
 </body>
 </html>
