@@ -398,5 +398,17 @@ footer {
     .right-column {
         gap: 20px;
     }
-
+    .rant-item {
+    text-align: left;
+    padding: 15px;
 }
+
+.rant-item p {
+    text-align: left;
+    line-height: 1.6;
+    margin: 10px 0;
+    word-break: normal;
+    overflow-wrap: break-word;
+}
+
+
