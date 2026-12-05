@@ -1,0 +1,400 @@
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #FFFFFF;
+    font-family: 'Bricolage Grotesque', sans-serif;
+    color: #365B87;
+    overflow-x: hidden;
+}
+
+
+/* HEADER */
+
+.header {
+    text-align: center;
+    padding: 35px 15px;
+}
+
+.header h1 {
+    font-family: 'Archivo Black', sans-serif;
+    font-size: clamp(28px, 5vw, 60px);
+    color: #5B83B5;
+    letter-spacing: 2px;
+}
+
+
+/* HOME SECTION */
+
+.hero {
+    min-height: 65vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 65px;
+    padding: 40px 8%;
+}
+
+.profile-container {
+    width: 280px;
+    height: 280px;
+    background: #BDD7F7;
+    padding: 12px;
+    flex-shrink: 0;
+
+    clip-path: polygon(
+        2% 4%, 20% 0%, 45% 2%, 75% 0%,
+        98% 5%, 96% 35%, 100% 70%,
+        98% 96%, 65% 94%, 35% 100%,
+        5% 96%, 7% 60%, 0% 30%
+    );
+}
+
+.profile-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.hero-content h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(38px, 5vw, 65px);
+    font-weight: 400;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.button {
+    background: #5B83B5;
+    color: white;
+    text-decoration: none;
+    padding: 13px 22px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: #365B87;
+    transform: translateY(-3px);
+}
+
+
+/* MAIN CARD LAYOUT */
+
+.card-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 25px;
+    max-width: 1250px;
+    margin: 30px auto;
+    padding: 20px;
+    align-items: start;
+}
+
+.content-section {
+    padding: 35px 25px;
+    border-radius: 25px;
+    min-width: 0;
+}
+
+.content-section h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 35px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.content-section p {
+    line-height: 1.7;
+    font-size: 16px;
+}
+
+.section-intro {
+    margin-bottom: 20px;
+}
+
+
+/* ABOUT CARD */
+
+.about-card {
+    background: #BDD7F7;
+    min-height: 350px;
+    clip-path: polygon(
+        3% 0%, 95% 2%, 100% 8%,
+        97% 94%, 90% 100%, 5% 97%, 0% 90%
+    );
+}
+
+.personal-info {
+    margin-top: 20px;
+}
+
+.personal-info p,
+.contact-info p {
+    margin-bottom: 12px;
+}
+
+.about-description {
+    margin-top: 20px;
+}
+
+
+/* CONTACT CARD */
+
+.contact-card {
+    background: #82A9DF;
+    min-height: 350px;
+    clip-path: polygon(
+        2% 3%, 92% 0%, 100% 7%,
+        96% 96%, 85% 100%, 0% 95%
+    );
+}
+
+.contact-info {
+    margin-top: 25px;
+}
+
+
+/* RIGHT COLUMN */
+
+.right-column {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+
+/* ACTIVITIES AND RANTS CARDS */
+
+.activities-card {
+    background: #879BB5;
+    color: white;
+    border-radius: 20px;
+}
+
+.diaries-card {
+    background: #BDD7F7;
+    color: #365B87;
+    border-radius: 20px;
+}
+
+.card-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.card-heading h2 {
+    margin-bottom: 0;
+}
+
+.expand-button {
+    width: 38px;
+    height: 38px;
+    border: none;
+    border-radius: 50%;
+    background: white;
+    color: #365B87;
+    font-size: 25px;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: 0.3s;
+}
+
+.expand-button:hover {
+    transform: rotate(90deg);
+}
+
+.expandable-content {
+    margin-top: 25px;
+}
+
+.add-button {
+    background: white;
+    color: #365B87;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 20px;
+    font-family: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.add-button:hover {
+    background: #EEF5FF;
+}
+
+
+/* FORMS */
+
+.entry-form {
+    background: rgba(255, 255, 255, 0.5);
+    padding: 18px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.entry-form input,
+.entry-form textarea {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border: 1px solid #BDD7F7;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+.entry-form textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.form-buttons {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.form-buttons button {
+    border: none;
+    background: #365B87;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 15px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.form-buttons button:hover {
+    background: #5B83B5;
+}
+
+
+/* ACTIVITY ITEMS */
+
+.activity-item,
+.note-item {
+    background: rgba(255, 255, 255, 0.75);
+    color: #365B87;
+    padding: 15px;
+    border-radius: 15px;
+    margin-bottom: 15px;
+    overflow-wrap: anywhere;
+}
+
+.activity-item img {
+    width: 100%;
+    max-height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 12px 0;
+}
+
+.activity-item h3,
+.note-item h3 {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.note-item p,
+.activity-item p {
+    white-space: pre-wrap;
+}
+
+
+/* EDIT AND DELETE BUTTONS */
+
+.entry-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.entry-actions button {
+    border: none;
+    background: #5B83B5;
+    color: white;
+    padding: 8px 13px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.entry-actions button:hover {
+    background: #365B87;
+}
+
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 30px 15px;
+    color: #879BB5;
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media screen and (max-width: 850px) {
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+        padding: 35px 20px;
+    }
+
+    .profile-container {
+        width: 220px;
+        height: 220px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .card-layout {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+
+    .content-section {
+        min-height: auto;
+    }
+
+    .right-column {
+        gap: 20px;
+    }
+
+}
